@@ -1,58 +1,58 @@
 [
 {
 "ne": "Dişsiz üst ve alt çenenin alçı modeli. Bütün işlemler bu modelin üstünde yapılır.",
-"nasil": "Modelde kret tepesini ve sulkusu bulun. Üstte tüberleri, altta retromolar pedleri bulun. Orta hattı ve kret tepesi çizgilerini modelin kenarına taşıyın.",
+"nasil": "Modelde kret tepesi ve sulkus bulunur. Üstte tüberler, altta retromolar pedler bulunur. Orta hat ve kret tepesi çizgileri modelin kenarına taşınır.",
 "kontrol": "Çizgiler mum duvar konduktan sonra da modelin kenarında görünür."
 },
 {
 "ne": "Baz plağın biteceği çizgi modele çizilir.",
-"nasil": "Üstte çizgi labial ve bukkal sulkustan geçer. Arkada tüberlerin arkasındaki çentiklerden ve titreşim hattından geçer. Altta labial, bukkal ve lingual sulkustan geçer. Arkada retromolar pedin en az üçte ikisini örter.",
+"nasil": "Üstte çizgi labial ve bukkal sulkustan geçer. Arkada hamular çentiklerden ve titreşim hattından geçer. Altta labial, bukkal ve lingual sulkustan geçer. Arkada retromolar pedin en az üçte ikisini örter.",
 "kontrol": "Çizgi kesintisizdir. Sulkusun kıvrıldığı yerden geçer."
 },
 {
 "ne": "Baz plak modele tam oturan sert plaktır. Mum duvar ve dişler bu plağın üstüne yapılır.",
-"nasil": "Modeldeki andırkatlar mumla doldurulur. Modele ayırıcı sürülür. Akrilik, sınır çizgisine kadar eşit kalınlıkta yayılır.",
+"nasil": "Modeldeki andırkatlar mumla doldurulur. Modele ayırıcı sürülür. Akrilik, sınır çizgisine kadar 2-3 mm kalınlıkta yayılır. Kret tepesinde daha ince bırakılır.",
 "kontrol": "Plak modele tam oturur ve oynamaz. Kenarı sınır çizgisinde biter. Modelden çıkınca şeklini korur."
 },
 {
 "ne": "Mum duvar dişlerin geleceği yeri ve yüksekliği gösterir.",
-"nasil": "Yükseklik sulkustan okluzal düzleme ölçülür. Önde frenulumun yanından ölçülür. Üst mum duvar önde 22 mm, arkada 18 mm yüksekliktedir. Kalınlığı önde 8 mm, arkada 10 mm'dir. Alt mum duvar önde 18 mm yüksekliktedir. Arkaya doğru alçalır ve retromolar pedin üçte iki yüksekliğinde biter. Kalınlığı üst mum duvarla aynıdır ve kret tepesinin üstünde durur. Okluzal yüz düzdür. Labial yüz hafif öne eğimlidir. Orta hat mumun üstüne işaretlenir.",
-"kontrol": "Okluzal yüz cama boydan boya değer. \"Cam\" düğmesiyle camı açıp bakın. İki mum duvar arada boşluk kalmadan kapanır."
+"nasil": "Yükseklik sulkustan oklüzal düzleme ölçülür. Önde frenulumun yanından ölçülür. Üst mum duvar önde 22 mm, arkada 18 mm yüksekliktedir. Kalınlığı önde 8 mm, arkada 10 mm'dir. Alt mum duvar önde 18 mm yüksekliktedir. Arkaya doğru alçalır ve retromolar pedin üçte iki yüksekliğinde biter. Kalınlığı üst mum duvarla aynıdır ve kret tepesinin üstünde durur. Oklüzal yüz düzdür. Labial yüz hafif öne eğimlidir. Orta hat mumun üstüne işaretlenir.",
+"kontrol": "Oklüzal yüz cama boydan boya değer. İki mum duvar arada boşluk kalmadan kapanır."
 },
 {
-"ne": "İki üst santral diş (11 ve 21) dizilir.",
+"ne": "İki üst santral kesici (11 ve 21) dizilir.",
 "nasil": "Mum duvardan bir diş genişliğinde yer açılır. Dişin labial yüzü mum duvarın ön yüzüyle aynı hizaya gelir. Kesici kenar cama boydan boya değer. Dişin boynu hafif içeri ve distale eğiktir.",
-"kontrol": "İki dişin arası orta hattadır. Camı açın: kesici kenarın mezial ve distal köşesi birlikte değer."
+"kontrol": "İki dişin arası orta hattadır. Cam teması kontrol edilir: kesici kenarın mezial ve distal köşesi birlikte değer."
 },
 {
-"ne": "Üst sağ lateral (12) ve kanin (13) dizilir.",
-"nasil": "Lateralin kesici kenarı camdan 0,5-1 mm yukarıda kalır. Boynu hafif distale eğiktir ve santralin boynundan biraz içeridedir. Kaninin tepesi cama değer. Kaninin boynu distale eğiktir (10-15 derece).",
+"ne": "Üst sağ lateral kesici (12) ve kanin (13) dizilir.",
+"nasil": "Lateralin kesici kenarı camdan 0,5-1 mm yukarıda kalır. Boynu hafif distale eğiktir ve santralin boynundan biraz içeridedir. Kaninin tepesi cama değer. Kaninin boynu distale eğiktir. Eğimi lateralinkinden azdır.",
 "kontrol": "Dişler mum duvarın çizdiği arkı izler. Dişlerin boyunları mumla örtülmez."
 },
 {
-"ne": "Üst sol lateral (22) ve kanin (23) dizilir. Üst ön dişler tamamlanır.",
+"ne": "Üst sol lateral kesici (22) ve kanin (23) dizilir. Üst ön dişler tamamlanır.",
 "nasil": "Sağ taraftaki kurallar geçerlidir. Lateral camdan 0,5-1 mm yukarıda kalır. Kaninin tepesi cama değer.",
 "kontrol": "Sağ ve sol dişler aynı yüksekliktedir. Orta hat kaymamıştır. Arkadaki mum duvar cama hâlâ tam değer."
 },
 {
 "ne": "Üst 1. premolarlar (14 ve 24) dizilir. Üst arka dişlerin ilkidir.",
 "nasil": "Mum duvardan bir diş genişliğinde yer açılır. Diş dike yakın durur. Yalnız bukkal tüberkül cama değer. Palatinal tüberkül cama çok yakındır ama değmez. Elde önce bir taraf, sonra öbür taraf dizilir. Sayfada iki taraf birlikte görünür.",
-"kontrol": "Camı açıp yandan bakın. Arkadaki mum duvar cama hâlâ tam değer."
+"kontrol": "Cam temasına yandan bakılır. Arkadaki mum duvar cama hâlâ tam değer."
 },
 {
 "ne": "Üst 2. premolarlar (15 ve 25) dizilir.",
 "nasil": "Diş dike yakın durur. Bukkal ve palatinal tüberkülün ikisi de cama değer.",
-"kontrol": "Camı açın: iki tüberkül birlikte değer. 1. premolar ile arasında boşluk yoktur."
+"kontrol": "Cam teması kontrol edilir: iki tüberkül birlikte değer. 1. premolar ile arasında boşluk yoktur."
 },
 {
 "ne": "Üst 1. molarlar (16 ve 26) dizilir.",
 "nasil": "Yalnız meziopalatinal tüberkül cama değer. Öbür tüberküller camdan uzaktır. Camdan en uzak tüberkül distobukkal tüberküldür.",
-"kontrol": "Camı açıp yandan bakın. Diş arkaya doğru camdan hafifçe uzaklaşır."
+"kontrol": "Cam temasına yandan bakılır. Diş arkaya doğru camdan hafifçe uzaklaşır."
 },
 {
 "ne": "Üst 2. molarlar (17 ve 27) dizilir. Üst dişler tamamlanır.",
 "nasil": "Hiçbir tüberkül cama değmez. Cama en yakın tüberkül meziopalatinal, en uzak tüberkül distobukkal tüberküldür.",
-"kontrol": "Camı açıp yandan bakın. Dişler arkaya doğru camdan hafifçe uzaklaşır. Bu eğri kompansasyon eğrisidir."
+"kontrol": "Cam temasına yandan bakılır. Dişler arkaya doğru camdan hafifçe uzaklaşır. Bu eğri kompansasyon eğrisidir."
 },
 {
 "ne": "İki alt 1. molar (36 ve 46) dizilir. Alt çenede ilk dizilen dişlerdir.",
@@ -61,32 +61,32 @@
 },
 {
 "ne": "Alt 2. molarlar ve alt 2. premolarlar dizilir.",
-"nasil": "Bir tarafta 2. molar ve 2. premolar dizilir, sonra öbür tarafa geçilir. Dişlerin santral olukları tek doğru üstündedir. Bu doğru alt kaninin tepesinden retromolar pedin ortasına gider. Üst 2. premoların palatinal tüberkülü alt 2. premoların distal marjinal sırtına oturur.",
+"nasil": "Bir tarafta 2. molar ve 2. premolar dizilir, sonra öbür tarafa geçilir. Dişlerin santral olukları tek doğru üstündedir. Bu doğru kret tepesinin üstündedir ve retromolar pedin ortasına gider. Üst 2. premoların palatinal tüberkülü alt 2. premoların distal marjinal sırtına oturur.",
 "kontrol": "Her diş karşıdaki iki dişle kapanır. Oklüzalden bakınca arka dişler bukkale doğru yay çizmez."
 },
 {
 "ne": "Altı alt ön diş dizilir.",
-"nasil": "Cam kullanılmaz. Dişler üst ön dişlere göre dizilir. Üst dişler alt dişleri dikeyde 1 mm örter. Yatayda aralarında 1 mm kalır. Dişler kret tepesinin üstünde ve dike yakın durur. Kesici kenar linguale yatmaz.",
-"kontrol": "Kesici kenarlar aynı seviyededir. Alt orta hat üst orta hatla aynıdır. Diş araları eşittir."
+"nasil": "Cam kullanılmaz. Dişler üst ön dişlere göre dizilir. Üst dişler alt dişleri dikeyde yaklaşık 1 mm örter (overbite). Yatayda aralarında 1-2 mm kalır (overjet). Dişler kret tepesinin üstünde ve dike yakın durur. Kesici kenar linguale yatmaz.",
+"kontrol": "Kesici kenarlar aynı seviyededir. Alt orta hat üst orta hatla aynıdır. Diş araları eşittir. Alt kaninin tepesi arka dişlerin santral oluklarıyla aynı doğrudadır."
 },
 {
 "ne": "Alt 1. premolarlar (34 ve 44) dizilir. En son dizilen dişlerdir.",
-"nasil": "Diş, kanin ile 2. premolar arasında kalan yere konur. Yer dar ya da geniş kalabilir. Bu yüzden bu diş sona bırakılır.",
+"nasil": "Diş, kanin ile 2. premolar arasında kalan yere konur. Yer dar ya da geniş kalabilir. Bu yüzden bu diş sona bırakılır. Yer dar kalırsa dişin mezial ve distal yüzü aşındırılır.",
 "kontrol": "Kanin ile 2. premolar arasında boşluk kalmaz. Diş karşıdaki iki dişle kapanır."
 },
 {
 "ne": "Dişlerin çevresi kaba mumla doldurulur.",
 "nasil": "Diş araları mumla doldurulur. Diş boyunlarının üstüne 1,5-2 mm kalınlıkta mum konur. Mum, kronun boyun kısmını da örter. Mum sulkusa kadar iner. Önce dış yüze mum eklenir. Mum soğuduktan sonra iç yüze geçilir. Üst çenede iç yüzdeki mum damağa doğru incelerek baz plağa karışır.",
-"kontrol": "Mum baz plağın kenarına kadar iner. Sıcak mum dişleri kaydırabilir. Kapanışı yeniden kontrol edin."
+"kontrol": "Mum baz plağın kenarına kadar iner. Sıcak mum dişleri kaydırabilir. Kapanış yeniden kontrol edilir."
 },
 {
 "ne": "Diş boyunlarının çevresindeki mum kesilir. Diş eti kenarı ve papiller ortaya çıkar.",
-"nasil": "Ucu sivri bir oyma aleti kullanılır. Dış yüzde alet 45 derece tutulur. Mum, kron ile boyun birleşimine kadar alınır. Aletin ucu dişin yüzeyinden ayrılmaz. Her dişin çevresi bir ya da iki kesintisiz hareketle dolaşılır. İç yüzde alet yatay tutulur.",
-"kontrol": "Papiller dişlerin değme noktasına kadar uzanır ve dışbükeydir. Diş aralarında yiyecek tutacak çukur yoktur."
+"nasil": "Ucu sivri bir modelaj spatülü kullanılır. Dış yüzde alet 45 derece tutulur. Mum, kron ile boyun birleşimine kadar alınır. Aletin ucu dişin yüzeyinden ayrılmaz. Her dişin çevresi bir ya da iki kesintisiz hareketle dolaşılır. İç yüzde alet yatay tutulur. Mum, diş boynu çizgisinin 0,5-1 mm kron tarafında kesilir. Çizginin altındaki mum alınmaz.",
+"kontrol": "Papiller dişlerin temas noktasına kadar uzanır ve dışbükeydir. Diş aralarında yiyecek tutacak çukur yoktur."
 },
 {
-"ne": "Mumun dış yüzüne kök kabartıları işlenir ve protez kenarları (flanjlar) biçimlendirilir.",
-"nasil": "Ucu yuvarlak bir aletle çalışılır. Üst ön dişlerde en uzun ve en belirgin kabartı kanindedir. En kısa kabartı lateraldedir. Alt ön dişlerde en uzun kabartı kaninde, en kısa kabartı santraldedir. Arka dişlerde kabartılar daha kısa ve daha siliktir. Premolarların kabartısı molarlarınkinden biraz uzundur. Labial ve bukkal kenarlar hafif içbükey yapılır. İç yüz düz bırakılır, diş diş işlenmez. Alt arka bölgede iç yüz dil için hafif içbükey yapılır.",
+"ne": "Mumun dış yüzüne kök kabartıları işlenir ve protez kanatları (flanjlar) biçimlendirilir.",
+"nasil": "Ucu yuvarlak bir aletle çalışılır. Üst ön dişlerde en uzun ve en belirgin kabartı kanindedir. En kısa kabartı lateraldedir. Alt ön dişlerde en uzun kabartı kaninde, en kısa kabartı santraldedir. Arka dişlerde kabartılar daha kısa ve daha siliktir. Premolarların kabartısı molarlarınkinden biraz uzundur. Labial ve bukkal kanatların dış yüzü hafif içbükey yapılır. İç yüz düz bırakılır, diş diş işlenmez. Alt arka bölgede iç yüz dil için hafif içbükey yapılır.",
 "kontrol": "Kabartılar ile aralarındaki çukurlar yuvarlak ve yumuşak geçişlidir. Boyları birbirinden farklıdır. Derin ve birbirine paralel oluklar yoktur. Diş kenarındaki mum her yerde yaklaşık 1 mm kalınlıktadır."
 }
 ]
