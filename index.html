@@ -52,6 +52,8 @@ h1 { font-size: 28px; }
 .seg, .icon, .pager { background: var(--panel); border: 2px solid var(--cizgi); border-radius: var(--r-kucuk); box-shadow: 3px 3px 0 var(--golge); }
 .seg { display: flex; gap: 2px; padding: 3px; min-width: 0; box-sizing: border-box; }
 .faces { order: 3; flex: 1 1 auto; max-width: 430px; }
+.sahne:not(.full):not(:fullscreen) .faces { max-width: none; }   /* ust satir bosluksuz: yonler kalan genisligi doldurur */
+.sahne:not(.full):not(:fullscreen) .bar > .icon { height: auto; align-self: stretch; }   /* yukseklik yandaki dugme sirasindan gelir */
 .seg button svg { display: block; margin: auto; }
 .seg button { flex: 1 1 0; min-width: 0; height: 40px; padding: 0 9px; border: 0; background: transparent; border-radius: 8px; cursor: pointer;
   font: 800 var(--k2) var(--f); color: var(--yazi); white-space: nowrap; }
