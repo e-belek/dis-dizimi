@@ -1,6 +1,6 @@
 # Diş Dizimi
 
-Total protezde diş dizimi ve mum modelajı, adım adım 3B. Diş Protez Teknolojisi programı için hazırlanmıştır.
+Total protezde mum duvar, diş dizimi ve mum modelajı. Diş Protez Teknolojisi programı için hazırlanmıştır.
 
 Site: https://e-belek.github.io/dis-dizimi/
 
