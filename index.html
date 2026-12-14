@@ -128,7 +128,7 @@ body.lock { overflow: hidden; }
     <button type="button" class="dugme kucuk ikincil" id="yardim" style="justify-self:start">Nasıl kullanılır?</button>
     <div class="panel aciklama" id="aciklama" hidden></div>
     <ol class="adimlar" id="adimlar"><li class="yukleniyor">Modeller yükleniyor.</li></ol>
-    <p class="renkler"><span><i style="background:#e6cf7a"></i>alçı model</span><span><i style="background:#e8a09a"></i>baz plak</span><span><i style="background:#d85c6a"></i>mum</span><span><i style="background:#f6f2e6"></i>diş</span></p>
+    <p class="renkler"><span><i style="background:#e6cf7a"></i>alçı model</span><span><i style="background:#e8a09a"></i>baz plak</span><span><i style="background:#d85c6a"></i>mum</span><span><i style="background:#f6eedd"></i>diş</span></p>
   </div>
   <div class="sahne">
     <canvas id="view" aria-label="3B model"></canvas>
@@ -144,7 +144,7 @@ body.lock { overflow: hidden; }
 <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
 <script>
 const $ = id => document.getElementById(id);
-const RENK = { model: 0xe6cf7a, baz: 0xe8a09a, duvar: 0xd85c6a, mum: 0xd85c6a, dis: 0xf6f2e6 };
+const RENK = { model: 0xe6cf7a, baz: 0xe8a09a, duvar: 0xd85c6a, mum: 0xd85c6a, dis: 0xf6eedd };   // ekranda A1 gibi gorunen acik fildisi (kart degeri #d0c6b0 isikla koyu ve gri kaliyor)
 const YON = [["Ön", 0, 10], ["Sağ", -90, 5], ["Sol", 90, 5], ["Arka", 180, 10], ["Oklüzal", 0, 90]];   // ad, onden donus, yukselme (derece); Sag = hastanin sagi
 const CENE = [["iki", "İkisi"], ["ust", "Üst"], ["alt", "Alt"]];
 const canvas = $("view"), rnd = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
@@ -307,15 +307,15 @@ addEventListener("keydown", e => { if (document.querySelector(".tour")) return; 
 const TUR = [
   ["#cene", "Çene", "İki çeneyi birlikte ya da tek tek gösterir."],
   ["#yonler", "Bakış yönü", "Dokununca kamera o yöne döner. Sağ ve sol, hastanın sağı ve soludur. Ark simgesi oklüzal bakıştır."],
-  ["canvas#view", "Döndürme ve yakınlaştırma", "Sürükleyince model döner. Telefonda iki parmakla yakınlaştırılır ve kaydırılır; bilgisayarda tekerlek ve sağ tık kullanılır."],
-  [".pager", "Adımlar arasında geçiş", "Oklarla bir önceki ya da sonraki adıma geçilir. Klavyede sol ve sağ ok tuşları da çalışır."],
+  ["canvas#view", "Döndürme ve yakınlaştırma", "Sürükleyince model döner. Telefonda iki parmak yakınlaştırır ve kaydırır; bilgisayarda tekerlek yakınlaştırır, sağ tık kaydırır."],
+  [".pager", "Adımlar arasında geçiş", "Oklar bir önceki ya da sonraki adımı açar. Klavyede sol ve sağ ok tuşları da çalışır."],
   ["#kaydir", "Kaydırma", "Açıkken sürükleme modeli döndürmez, kaydırır. Yeniden dokununca döndürmeye döner."],
-  ["#cam", "Cam", "Oklüzal düzleme cam levha koyar. Mum duvarın ve dişlerin cama değip değmediğine bakılır. Yeniden dokununca cam kalkar."],
+  ["#cam", "Cam", "Oklüzal düzleme cam levha koyar. Cam, mum duvarın ve dişlerin oklüzal düzleme değip değmediğini gösterir. Yeniden dokununca cam kalkar."],
   ["#tam", "Tam ekran", "Modeli tam ekranda açar."],
   [".scale", "Ölçek", "Çubuğun boyu yazan ölçü kadardır; yakınlaştırdıkça değişir."],
-  ["#aciklama", "Adım açıklaması", "Adımda ne yapıldığı, nasıl yapıldığı ve neyin kontrol edileceği yazar."],
+  ["#aciklama", "Adım açıklaması", "Adımda ne yapıldığını, nasıl yapıldığını ve neyin kontrol edileceğini gösterir."],
   ["#adimlar", "Adım listesi", "Bir adıma dokununca model o adıma geçer."],
-  [".renkler", "Renkler", "Sarı alçı model, pembe baz plak, kırmızı mum, açık renk diştir."],
+  [".renkler", "Renkler", "Sarı alçı model, pembe baz plak, kırmızı mum, açık fildişi diştir."],
 ];
 function tur() {
   const steps = TUR.filter(([sel]) => { const e = document.querySelector(sel); return e && !e.hidden && e.getClientRects().length; });
